@@ -1,0 +1,29 @@
+h1{
+  color:blue;
+}
+.heading{
+  color:green;
+}
+#title{
+  color:red;
+}
+
+#title{
+  color:blue !important;
+}
+.heading{
+  color:purple;
+}
+h1{
+  color:red;
+}
+p{
+  color:red;
+}
+p{
+  color:green;
+}
+/* CSS SPECIFICITY EXAMPLES */
+/*1.element selector:0,0,0,1 */
+/*2 class selector: 0,0,1,0 */
+/*3 id selector:0,1,0,0 */
